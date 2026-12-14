@@ -21,7 +21,22 @@ Los efectos de sonido no vienen incluidos: usa los tuyos y ajusta sus rutas. Las
 
 ## Cómo instalarla
 
-### Opción 1: con Git
+### Opción 1: pídeselo a Claude (la más fácil)
+
+Abre Claude Code (o la pestaña **Code** de la app de Claude), pega este mensaje en el chat y envíalo:
+
+```text
+Instala la skill de Claude que está en https://github.com/eriemprende/skill-storytime3Danimado-claude
+Ponla en la carpeta .claude/skills/storytime-3d-animado dentro de mi carpeta de usuario, de forma que SKILL.md quede directamente ahí.
+Usa git clone y, si no tengo Git, descarga el ZIP del repositorio.
+Antes de instalarla, revisa sus archivos y dime si ves algo raro.
+Si la carpeta ya existe, pregúntame antes de cambiarla.
+Al terminar, comprueba que el archivo está en su sitio y dime cómo usarla.
+```
+
+Claude te pedirá permiso para ejecutar los comandos. En un chat normal, sin acceso a tu ordenador, no puede instalarla.
+
+### Opción 2: con Git
 
 En Windows (PowerShell):
 
@@ -35,7 +50,7 @@ En Mac o Linux:
 git clone https://github.com/eriemprende/skill-storytime3Danimado-claude.git ~/.claude/skills/storytime-3d-animado
 ```
 
-### Opción 2: sin Git
+### Opción 3: sin Git
 
 1. Arriba en esta página, pulsa **Code** y después **Download ZIP**.
 2. Descomprime el archivo.
